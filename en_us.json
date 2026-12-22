@@ -1,0 +1,23 @@
+{
+  "item.medievalkingdoms.iron_longsword": "Iron Longsword",
+  "item.medievalkingdoms.royal_broadsword": "Royal Broadsword",
+  "item.medievalkingdoms.knightly_saber": "Knightly Saber",
+  "item.medievalkingdoms.duelist_rapier": "Duelist Rapier",
+  "item.medievalkingdoms.steel_dagger": "Steel Dagger",
+  "item.medievalkingdoms.assassin_blade": "Assassin Blade",
+  "item.medievalkingdoms.war_axe": "War Axe",
+  "item.medievalkingdoms.viking_axe": "Viking Axe",
+  "item.medievalkingdoms.great_axe": "Great Axe",
+  "item.medievalkingdoms.war_hammer": "War Hammer",
+  "item.medievalkingdoms.mace": "Mace",
+  "item.medievalkingdoms.morningstar": "Morningstar",
+  "item.medievalkingdoms.spear": "Infantry Spear",
+  "item.medievalkingdoms.winged_spear": "Winged Spear",
+  "item.medievalkingdoms.halberd": "Halberd",
+  "item.medievalkingdoms.glaive": "Glaive",
+  "item.medievalkingdoms.pike": "Pike",
+  "item.medievalkingdoms.shortbow": "Hunter's Shortbow",
+  "item.medievalkingdoms.crossbow_bolt": "Steel Crossbow Bolt",
+  "item.medievalkingdoms.royal_scepter": "Royal Scepter",
+  "itemGroup.medievalkingdoms.weapons": "Medieval Kingdoms"
+}

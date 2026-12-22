@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "medievalkingdoms",
+  "version": "${version}",
+  "name": "Medieval Kingdoms",
+  "description": "A modern medieval fantasy expansion for Minecraft: weapons, kingdoms, structures and RPG systems.",
+  "authors": [
+    "Medieval Kingdoms Team"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.medievalkingdoms.MedievalKingdoms"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
